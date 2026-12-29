@@ -4,7 +4,10 @@ A central hub for my experimental audio tools, sequencers, and MIDI utilities. B
 
 *Note: Several projects now feature a **DAW iteration** with WAV recording and experimental MIDI capabilities. The groovebox (SQ_2046), drum machine (VW-D16), and the analogue engine (VW-DS10) also support individual stem and master export.*
 
-## Sequencers & Synthesisers
+## Sequencers & Synths
+
+*   **[MS-10 Emulator](https://voltageandwave.co.uk/emulator.html#p1)**
+    A non-commercial, browser-based emulation of the KORG MS-10, built with the Web Audio API, with playable keys, 30 classic setting examples and a live scope and spectrum display.
 
 *   **[AV-20](https://github.com/josev2046/Analogue-Vocoder-Emulator)** | **[Live Environment](https://josev2046.github.io/Analogue-Vocoder-Emulator/)**
     A 20-band analogue vocoder emulator built entirely on the native Web Audio API. Modelled on the late-1970s Korg VC-10, it features a polyphonic carrier synth, a 20-band envelope-following filter bank, and built-in WAV recording.
